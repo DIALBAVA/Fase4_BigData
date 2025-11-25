@@ -1,0 +1,124 @@
+🗄️ Implementación de Consultas en MongoDB – Diego Bautista
+
+Fase 2 – Tarea 4 – Big Data – UNAD
+Colección utilizada: productos
+Base de datos: catalogo_productos
+
+Este archivo contiene todas las operaciones realizadas en MongoDB, incluyendo inserción, selección, actualización, eliminación, consultas avanzadas y un pipeline de agregación.
+
+## 1️⃣ Inserción de documentos (100 documentos)
+
+Los 100 documentos fueron generados en formato JSON y cargados mediante la opción Import JSON de MongoDB Compass.
+
+Archivo importado:
+catalogo_productos_100.json
+
+## 2️⃣ Consultas básicas
+📌 2.1 Seleccionar todos los documentos
+db.productos.find()
+
+📌 2.2 Contar documentos
+db.productos.countDocuments()
+
+📌 2.3 Insertar un documento manual (ejemplo)
+db.productos.insertOne({
+  producto_id: "PX01",
+  nombre: "Producto de prueba",
+  categoria: "Accesorios",
+  precio: 123000,
+  stock: 10
+})
+
+📌 2.4 Eliminar un documento (ejemplo)
+db.productos.deleteOne({ producto_id: "PX01" })
+
+## 3️⃣ Consultas con filtros y operadores
+📌 3.1 Filtrar por categoría
+db.productos.find({ categoria: "Accesorios" })
+
+📌 3.2 Productos con precio mayor a 200.000
+db.productos.find({ precio: { $gt: 200000 } })
+
+📌 3.3 Stock menor a 20
+db.productos.find({ stock: { $lt: 20 } })
+
+📌 3.4 Categoría en un conjunto de valores
+db.productos.find({ categoria: { $in: ["Componentes", "Audio"] } })
+
+📌 3.5 Filtro combinado
+db.productos.find({
+  categoria: "Componentes",
+  precio: { $gte: 150000 }
+})
+
+## 4️⃣ Operaciones de actualización
+📌 4.1 Actualizar stock de un producto
+db.productos.updateOne(
+  { producto_id: "P001" },
+  { $set: { stock: 30 } }
+)
+
+📌 4.2 Aumentar el stock en +5 unidades
+db.productos.updateOne(
+  { producto_id: "P010" },
+  { $inc: { stock: 5 } }
+)
+
+## 5️⃣ Operaciones de eliminación
+📌 5.1 Eliminar un producto específico
+db.productos.deleteOne({ producto_id: "P015" })
+
+📌 5.2 Eliminar productos con stock = 0
+db.productos.deleteMany({ stock: 0 })
+
+## 6️⃣ Consultas de agregación (estadísticas)
+📌 6.1 Productos agrupados por categoría
+db.productos.aggregate([
+  {
+    $group: {
+      _id: "$categoria",
+      total_productos: { $sum: 1 }
+    }
+  }
+])
+
+📌 6.2 Promedio de precios por categoría
+db.productos.aggregate([
+  {
+    $group: {
+      _id: "$categoria",
+      promedio_precio: { $avg: "$precio" }
+    }
+  }
+])
+
+📌 6.3 Máximo y mínimo precio por categoría
+db.productos.aggregate([
+  {
+    $group: {
+      _id: "$categoria",
+      max_precio: { $max: "$precio" },
+      min_precio: { $min: "$precio" }
+    }
+  }
+])
+
+📌 6.4 Total de stock por categoría
+db.productos.aggregate([
+  {
+    $group: {
+      _id: "$categoria",
+      total_stock: { $sum: "$stock" }
+    }
+  }
+])
+
+## 7️⃣ Conclusión Individual
+
+La implementación de MongoDB permitió gestionar información semiestructurada de manera eficiente mediante documentos JSON. Las consultas aplicadas demostraron la flexibilidad de MongoDB para filtrar, actualizar, eliminar y agregar información sin necesidad de un esquema rígido. Además, el pipeline de agregación facilitó el cálculo de estadísticas, mostrando cómo MongoDB soporta análisis rápidos sobre grandes volúmenes de datos. Este ejercicio fortaleció el entendimiento del modelo NoSQL y su aplicabilidad en escenarios reales de Big Data.
+
+✔️ Fin del documento
+
+Autor: Diego Bautista
+Programa: Ingeniería de Sistemas – UNAD
+Curso: Big Data

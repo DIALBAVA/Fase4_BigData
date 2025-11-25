@@ -1,0 +1,1152 @@
+[
+  {
+    "producto_id": "P001",
+    "nombre": "Producto 1",
+    "categoria": "Accesorios",
+    "precio": 306635,
+    "stock": 12,
+    "proveedor": { "nombre": "Corsair", "pais": "China" },
+    "caracteristicas": ["Ergonómico"],
+    "fecha_ingreso": "2024-03-20"
+  },
+  {
+    "producto_id": "P002",
+    "nombre": "Producto 2",
+    "categoria": "Audio",
+    "precio": 286197,
+    "stock": 49,
+    "proveedor": { "nombre": "Sony", "pais": "Japón" },
+    "caracteristicas": ["IPS", "Cancelación de ruido"],
+    "fecha_ingreso": "2024-02-27"
+  },
+  {
+    "producto_id": "P003",
+    "nombre": "Producto 3",
+    "categoria": "Monitores",
+    "precio": 2413072,
+    "stock": 46,
+    "proveedor": { "nombre": "Sony", "pais": "Colombia" },
+    "caracteristicas": ["IPS"],
+    "fecha_ingreso": "2024-06-07"
+  },
+  {
+    "producto_id": "P004",
+    "nombre": "Producto 4",
+    "categoria": "Accesorios",
+    "precio": 1213182,
+    "stock": 5,
+    "proveedor": { "nombre": "Tech Import", "pais": "USA" },
+    "caracteristicas": ["Ergonómico"],
+    "fecha_ingreso": "2024-03-12"
+  },
+  {
+    "producto_id": "P005",
+    "nombre": "Producto 5",
+    "categoria": "Almacenamiento",
+    "precio": 2876038,
+    "stock": 40,
+    "proveedor": { "nombre": "Samsung", "pais": "Japon" },
+    "caracteristicas": ["RGB"],
+    "fecha_ingreso": "2024-06-07"
+  },
+{
+  "producto_id": "P006",
+  "nombre": "Audífonos Inalámbricos BT",
+  "categoria": "Audio",
+  "precio": 250000,
+  "stock": 30,
+  "proveedor": { "nombre": "Sony", "pais": "Japón" },
+  "caracteristicas": ["Bluetooth", "Cancelación de ruido"],
+  "fecha_ingreso": "2024-02-15"
+},
+{
+  "producto_id": "P007",
+  "nombre": "Webcam Full HD",
+  "categoria": "Accesorios",
+  "precio": 89000,
+  "stock": 15,
+  "proveedor": { "nombre": "Genius", "pais": "China" },
+  "caracteristicas": ["1080p", "Micrófono integrado"],
+  "fecha_ingreso": "2024-03-10"
+},
+{
+  "producto_id": "P008",
+  "nombre": "Impresora Multifuncional",
+  "categoria": "Oficina",
+  "precio": 450000,
+  "stock": 8,
+  "proveedor": { "nombre": "HP", "pais": "USA" },
+  "caracteristicas": ["Wifi", "Escáner"],
+  "fecha_ingreso": "2024-05-22"
+},
+{
+  "producto_id": "P009",
+  "nombre": "Tablet 10'' Android",
+  "categoria": "Tablets",
+  "precio": 900000,
+  "stock": 20,
+  "proveedor": { "nombre": "Samsung", "pais": "Corea" },
+  "caracteristicas": ["Octa-Core", "4GB RAM"],
+  "fecha_ingreso": "2024-06-14"
+},
+{
+  "producto_id": "P010",
+  "nombre": "Router WiFi 6",
+  "categoria": "Redes",
+  "precio": 300000,
+  "stock": 18,
+  "proveedor": { "nombre": "TP-Link", "pais": "China" },
+  "caracteristicas": ["WiFi 6", "1200 Mbps"],
+  "fecha_ingreso": "2024-06-30"
+},
+{
+  "producto_id": "P011",
+  "nombre": "Disco Duro Externo 1TB",
+  "categoria": "Almacenamiento",
+  "precio": 240000,
+  "stock": 22,
+  "proveedor": { "nombre": "Seagate", "pais": "USA" },
+  "caracteristicas": ["USB 3.0", "1TB"],
+  "fecha_ingreso": "2024-07-12"
+},
+{
+  "producto_id": "P012",
+  "nombre": "SSD NVMe 512GB",
+  "categoria": "Almacenamiento",
+  "precio": 270000,
+  "stock": 14,
+  "proveedor": { "nombre": "Kingston", "pais": "Taiwán" },
+  "caracteristicas": ["Alta velocidad", "PCIe 3.0"],
+  "fecha_ingreso": "2024-07-29"
+},
+{
+  "producto_id": "P013",
+  "nombre": "Memoria RAM 16GB DDR4",
+  "categoria": "Componentes",
+  "precio": 150000,
+  "stock": 35,
+  "proveedor": { "nombre": "Corsair", "pais": "USA" },
+  "caracteristicas": ["DDR4", "3200MHz"],
+  "fecha_ingreso": "2024-08-03"
+},
+{
+  "producto_id": "P014",
+  "nombre": "Fuente de Poder 650W",
+  "categoria": "Componentes",
+  "precio": 180000,
+  "stock": 17,
+  "proveedor": { "nombre": "EVGA", "pais": "USA" },
+  "caracteristicas": ["80 Plus Bronze"],
+  "fecha_ingreso": "2024-08-20"
+},
+{
+  "producto_id": "P015",
+  "nombre": "Case ATX con Vidrio Templado",
+  "categoria": "Componentes",
+  "precio": 220000,
+  "stock": 10,
+  "proveedor": { "nombre": "NZXT", "pais": "USA" },
+  "caracteristicas": ["Vidrio templado", "ATX"],
+  "fecha_ingreso": "2024-09-01"
+},
+{
+  "producto_id": "P016",
+  "nombre": "Parlante Bluetooth Portable",
+  "categoria": "Audio",
+  "precio": 95000,
+  "stock": 40,
+  "proveedor": { "nombre": "Sony", "pais": "Japón" },
+  "caracteristicas": ["Bluetooth", "Resistente al agua"],
+  "fecha_ingreso": "2024-02-11"
+},
+{
+  "producto_id": "P017",
+  "nombre": "Cable HDMI 4K 2m",
+  "categoria": "Accesorios",
+  "precio": 20000,
+  "stock": 60,
+  "proveedor": { "nombre": "Tech Import", "pais": "Colombia" },
+  "caracteristicas": ["4K", "2 metros"],
+  "fecha_ingreso": "2024-03-05"
+},
+{
+  "producto_id": "P018",
+  "nombre": "Monitor 24'' IPS",
+  "categoria": "Monitores",
+  "precio": 650000,
+  "stock": 12,
+  "proveedor": { "nombre": "Acer", "pais": "Taiwán" },
+  "caracteristicas": ["IPS", "Full HD"],
+  "fecha_ingreso": "2024-04-19"
+},
+{
+  "producto_id": "P019",
+  "nombre": "PC Gamer i5 8GB",
+  "categoria": "Computadores",
+  "precio": 2900000,
+  "stock": 6,
+  "proveedor": { "nombre": "HP", "pais": "USA" },
+  "caracteristicas": ["i5", "SSD 256GB"],
+  "fecha_ingreso": "2024-05-10"
+},
+{
+  "producto_id": "P020",
+  "nombre": "Mouse Inalámbrico",
+  "categoria": "Accesorios",
+  "precio": 45000,
+  "stock": 55,
+  "proveedor": { "nombre": "LogiTech", "pais": "USA" },
+  "caracteristicas": ["Wireless"],
+  "fecha_ingreso": "2024-05-27"
+},
+{
+  "producto_id": "P021",
+  "nombre": "Teclado Ergonómico",
+  "categoria": "Accesorios",
+  "precio": 110000,
+  "stock": 25,
+  "proveedor": { "nombre": "Tech Import", "pais": "Colombia" },
+  "caracteristicas": ["Ergonómico"],
+  "fecha_ingreso": "2024-06-14"
+},
+{
+  "producto_id": "P022",
+  "nombre": "Disco Duro 2TB",
+  "categoria": "Almacenamiento",
+  "precio": 320000,
+  "stock": 20,
+  "proveedor": { "nombre": "Seagate", "pais": "USA" },
+  "caracteristicas": ["2TB"],
+  "fecha_ingreso": "2024-06-29"
+},
+{
+  "producto_id": "P023",
+  "nombre": "UPS 1000VA",
+  "categoria": "Oficina",
+  "precio": 380000,
+  "stock": 9,
+  "proveedor": { "nombre": "APC", "pais": "USA" },
+  "caracteristicas": ["1000VA"],
+  "fecha_ingreso": "2024-07-10"
+},
+{
+  "producto_id": "P024",
+  "nombre": "Barra de Sonido 120W",
+  "categoria": "Audio",
+  "precio": 420000,
+  "stock": 14,
+  "proveedor": { "nombre": "Samsung", "pais": "Corea" },
+  "caracteristicas": ["Bluetooth", "120W"],
+  "fecha_ingreso": "2024-07-27"
+},
+{
+  "producto_id": "P025",
+  "nombre": "Tarjeta de Video RTX 3060",
+  "categoria": "Componentes",
+  "precio": 1800000,
+  "stock": 7,
+  "proveedor": { "nombre": "EVGA", "pais": "USA" },
+  "caracteristicas": ["12GB GDDR6"],
+  "fecha_ingreso": "2024-08-03"
+},
+{
+  "producto_id": "P026",
+  "nombre": "Switch de Red 16 Puertos",
+  "categoria": "Redes",
+  "precio": 280000,
+  "stock": 15,
+  "proveedor": { "nombre": "TP-Link", "pais": "China" },
+  "caracteristicas": ["16 puertos"],
+  "fecha_ingreso": "2024-08-20"
+},
+{
+  "producto_id": "P027",
+  "nombre": "Hub USB 3.0 4 Puertos",
+  "categoria": "Accesorios",
+  "precio": 35000,
+  "stock": 50,
+  "proveedor": { "nombre": "Tech Import", "pais": "Colombia" },
+  "caracteristicas": ["USB 3.0"],
+  "fecha_ingreso": "2024-09-02"
+},
+{
+  "producto_id": "P028",
+  "nombre": "Laptop i3 8GB",
+  "categoria": "Computadores",
+  "precio": 2100000,
+  "stock": 10,
+  "proveedor": { "nombre": "Dell", "pais": "USA" },
+  "caracteristicas": ["i3", "SSD 256GB"],
+  "fecha_ingreso": "2024-09-16"
+},
+{
+  "producto_id": "P029",
+  "nombre": "Memoria USB 64GB",
+  "categoria": "Almacenamiento",
+  "precio": 45000,
+  "stock": 60,
+  "proveedor": { "nombre": "Kingston", "pais": "Taiwán" },
+  "caracteristicas": ["64GB"],
+  "fecha_ingreso": "2024-09-25"
+},
+{
+  "producto_id": "P030",
+  "nombre": "Panel LED 32''",
+  "categoria": "Monitores",
+  "precio": 780000,
+  "stock": 11,
+  "proveedor": { "nombre": "Acer", "pais": "Taiwán" },
+  "caracteristicas": ["LED", "32 pulgadas"],
+  "fecha_ingreso": "2024-10-01"
+},
+{
+  "producto_id": "P031",
+  "nombre": "Router Mesh",
+  "categoria": "Redes",
+  "precio": 640000,
+  "stock": 9,
+  "proveedor": { "nombre": "TP-Link", "pais": "China" },
+  "caracteristicas": ["Mesh WiFi"],
+  "fecha_ingreso": "2024-04-18"
+},
+{
+  "producto_id": "P032",
+  "nombre": "Micrófono USB Studio",
+  "categoria": "Audio",
+  "precio": 300000,
+  "stock": 20,
+  "proveedor": { "nombre": "Sony", "pais": "Japón" },
+  "caracteristicas": ["USB", "Alta sensibilidad"],
+  "fecha_ingreso": "2024-04-25"
+},
+{
+  "producto_id": "P033",
+  "nombre": "Cámara Seguridad WiFi",
+  "categoria": "Oficina",
+  "precio": 180000,
+  "stock": 14,
+  "proveedor": { "nombre": "Samsung", "pais": "Corea" },
+  "caracteristicas": ["WiFi", "1080p"],
+  "fecha_ingreso": "2024-05-03"
+},
+{
+  "producto_id": "P034",
+  "nombre": "Combo Teclado + Mouse",
+  "categoria": "Accesorios",
+  "precio": 75000,
+  "stock": 45,
+  "proveedor": { "nombre": "LogiTech", "pais": "USA" },
+  "caracteristicas": ["Wireless"],
+  "fecha_ingreso": "2024-05-21"
+},
+{
+  "producto_id": "P035",
+  "nombre": "Silla Oficina Ergonómica",
+  "categoria": "Mobiliario",
+  "precio": 320000,
+  "stock": 10,
+  "proveedor": { "nombre": "RacerPro", "pais": "China" },
+  "caracteristicas": ["Ergonómica"],
+  "fecha_ingreso": "2024-06-10"
+},
+{
+  "producto_id": "P036",
+  "nombre": "Adaptador USB WiFi 5",
+  "categoria": "Redes",
+  "precio": 52000,
+  "stock": 35,
+  "proveedor": { "nombre": "TP-Link", "pais": "China" },
+  "caracteristicas": ["WiFi 5"],
+  "fecha_ingreso": "2024-06-29"
+},
+{
+  "producto_id": "P037",
+  "nombre": "Proyector 1080p",
+  "categoria": "Oficina",
+  "precio": 540000,
+  "stock": 7,
+  "proveedor": { "nombre": "Acer", "pais": "Taiwán" },
+  "caracteristicas": ["1080p"],
+  "fecha_ingreso": "2024-07-18"
+},
+{
+  "producto_id": "P038",
+  "nombre": "Micrófono Lavalier",
+  "categoria": "Audio",
+  "precio": 65000,
+  "stock": 38,
+  "proveedor": { "nombre": "Tech Import", "pais": "Colombia" },
+  "caracteristicas": ["Micro Lavalier"],
+  "fecha_ingreso": "2024-07-29"
+},
+{
+  "producto_id": "P039",
+  "nombre": "Base Refrigeración Laptop",
+  "categoria": "Accesorios",
+  "precio": 58000,
+  "stock": 26,
+  "proveedor": { "nombre": "CoolerMaster", "pais": "China" },
+  "caracteristicas": ["Ventilación doble"],
+  "fecha_ingreso": "2024-08-08"
+},
+{
+  "producto_id": "P040",
+  "nombre": "Tablet Gráfica Digital",
+  "categoria": "Tablets",
+  "precio": 350000,
+  "stock": 12,
+  "proveedor": { "nombre": "Wacom", "pais": "Japón" },
+  "caracteristicas": ["Stylus"],
+  "fecha_ingreso": "2024-08-22"
+},
+{
+  "producto_id": "P041",
+  "nombre": "Disco Externo SSD 1TB",
+  "categoria": "Almacenamiento",
+  "precio": 520000,
+  "stock": 17,
+  "proveedor": { "nombre": "Samsung", "pais": "Corea" },
+  "caracteristicas": ["SSD", "1TB"],
+  "fecha_ingreso": "2024-09-03"
+},
+{
+  "producto_id": "P042",
+  "nombre": "Teclado 60% RGB",
+  "categoria": "Accesorios",
+  "precio": 180000,
+  "stock": 22,
+  "proveedor": { "nombre": "Corsair", "pais": "USA" },
+  "caracteristicas": ["RGB", "Compacto"],
+  "fecha_ingreso": "2024-09-14"
+},
+{
+  "producto_id": "P043",
+  "nombre": "Monitor 32'' 4K",
+  "categoria": "Monitores",
+  "precio": 1450000,
+  "stock": 8,
+  "proveedor": { "nombre": "Samsung", "pais": "Corea" },
+  "caracteristicas": ["4K", "32 pulgadas"],
+  "fecha_ingreso": "2024-09-30"
+},
+{
+  "producto_id": "P044",
+  "nombre": "Kit Herramientas PC",
+  "categoria": "Accesorios",
+  "precio": 40000,
+  "stock": 50,
+  "proveedor": { "nombre": "Tech Import", "pais": "Colombia" },
+  "caracteristicas": ["Herramientas PC"],
+  "fecha_ingreso": "2024-10-08"
+},
+{
+  "producto_id": "P045",
+  "nombre": "Headset Gamer 7.1",
+  "categoria": "Audio",
+  "precio": 190000,
+  "stock": 16,
+  "proveedor": { "nombre": "Sony", "pais": "Japón" },
+  "caracteristicas": ["7.1", "RGB"],
+  "fecha_ingreso": "2024-10-16"
+},
+{
+  "producto_id": "P046",
+  "nombre": "Parlante de Escritorio",
+  "categoria": "Audio",
+  "precio": 78000,
+  "stock": 28,
+  "proveedor": { "nombre": "LogiTech", "pais": "USA" },
+  "caracteristicas": ["Stereo"],
+  "fecha_ingreso": "2024-10-24"
+},
+{
+  "producto_id": "P047",
+  "nombre": "Cámara DSLR 24MP",
+  "categoria": "Oficina",
+  "precio": 2300000,
+  "stock": 5,
+  "proveedor": { "nombre": "Sony", "pais": "Japón" },
+  "caracteristicas": ["24MP"],
+  "fecha_ingreso": "2024-11-01"
+},
+{
+  "producto_id": "P048",
+  "nombre": "Cable USB-C 1m",
+  "categoria": "Accesorios",
+  "precio": 25000,
+  "stock": 80,
+  "proveedor": { "nombre": "Tech Import", "pais": "Colombia" },
+  "caracteristicas": ["USB-C"],
+  "fecha_ingreso": "2024-11-07"
+},
+{
+  "producto_id": "P049",
+  "nombre": "Hub Tipo C HDMI + USB",
+  "categoria": "Accesorios",
+  "precio": 95000,
+  "stock": 32,
+  "proveedor": { "nombre": "LogiTech", "pais": "USA" },
+  "caracteristicas": ["HDMI", "USB 3.0"],
+  "fecha_ingreso": "2024-11-14"
+},
+{
+  "producto_id": "P050",
+  "nombre": "Mouse Gamer RGB",
+  "categoria": "Accesorios",
+  "precio": 62000,
+  "stock": 47,
+  "proveedor": { "nombre": "Corsair", "pais": "USA" },
+  "caracteristicas": ["RGB", "7200 DPI"],
+  "fecha_ingreso": "2024-11-20"
+},
+{
+    "producto_id": "P051",
+    "nombre": "Producto 51",
+    "categoria": "Accesorios",
+    "precio": 184000,
+    "stock": 18,
+    "proveedor": {
+        "nombre": "TP-Link",
+        "pais": "China"
+    },
+    "caracteristicas": ["RGB", "Alta velocidad"],
+    "fecha_ingreso": "2024-06-11"
+},
+{
+    "producto_id": "P052",
+    "nombre": "Producto 52",
+    "categoria": "Audio",
+    "precio": 459000,
+    "stock": 22,
+    "proveedor": {
+        "nombre": "Sony",
+        "pais": "Japón"
+    },
+    "caracteristicas": ["Cancelación de ruido"],
+    "fecha_ingreso": "2024-05-19"
+},
+{
+    "producto_id": "P053",
+    "nombre": "Producto 53",
+    "categoria": "Componentes",
+    "precio": 275000,
+    "stock": 15,
+    "proveedor": {
+        "nombre": "Corsair",
+        "pais": "USA"
+    },
+    "caracteristicas": ["RGB", "Ergonómico"],
+    "fecha_ingreso": "2024-03-22"
+},
+{
+    "producto_id": "P054",
+    "nombre": "Producto 54",
+    "categoria": "Monitores",
+    "precio": 1380000,
+    "stock": 7,
+    "proveedor": {
+        "nombre": "Acer",
+        "pais": "Taiwán"
+    },
+    "caracteristicas": ["IPS"],
+    "fecha_ingreso": "2024-07-03"
+},
+{
+    "producto_id": "P055",
+    "nombre": "Producto 55",
+    "categoria": "Redes",
+    "precio": 329000,
+    "stock": 19,
+    "proveedor": {
+        "nombre": "TP-Link",
+        "pais": "China"
+    },
+    "caracteristicas": ["WiFi 6"],
+    "fecha_ingreso": "2024-04-11"
+},
+{
+    "producto_id": "P056",
+    "nombre": "Producto 56",
+    "categoria": "Almacenamiento",
+    "precio": 289000,
+    "stock": 25,
+    "proveedor": {
+        "nombre": "Kingston",
+        "pais": "Taiwán"
+    },
+    "caracteristicas": ["Alta velocidad", "SSD"],
+    "fecha_ingreso": "2024-10-21"
+},
+{
+    "producto_id": "P057",
+    "nombre": "Producto 57",
+    "categoria": "Computadores",
+    "precio": 2460000,
+    "stock": 6,
+    "proveedor": {
+        "nombre": "Dell",
+        "pais": "USA"
+    },
+    "caracteristicas": ["IPS"],
+    "fecha_ingreso": "2024-08-14"
+},
+{
+    "producto_id": "P058",
+    "nombre": "Producto 58",
+    "categoria": "Accesorios",
+    "precio": 124000,
+    "stock": 17,
+    "proveedor": {
+        "nombre": "LogiTech",
+        "pais": "USA"
+    },
+    "caracteristicas": ["Bluetooth"],
+    "fecha_ingreso": "2024-01-29"
+},
+{
+    "producto_id": "P059",
+    "nombre": "Producto 59",
+    "categoria": "Audio",
+    "precio": 569000,
+    "stock": 12,
+    "proveedor": {
+        "nombre": "Sony",
+        "pais": "Japón"
+    },
+    "caracteristicas": ["Cancelación de ruido"],
+    "fecha_ingreso": "2024-12-02"
+},
+{
+    "producto_id": "P060",
+    "nombre": "Producto 60",
+    "categoria": "Componentes",
+    "precio": 374000,
+    "stock": 14,
+    "proveedor": {
+        "nombre": "Corsair",
+        "pais": "USA"
+    },
+    "caracteristicas": ["Alta velocidad"],
+    "fecha_ingreso": "2024-11-12"
+},
+{
+    "producto_id": "P061",
+    "nombre": "Producto 61",
+    "categoria": "Monitores",
+    "precio": 1560000,
+    "stock": 8,
+    "proveedor": {
+        "nombre": "Acer",
+        "pais": "Taiwán"
+    },
+    "caracteristicas": ["IPS", "RGB"],
+    "fecha_ingreso": "2024-04-18"
+},
+{
+    "producto_id": "P062",
+    "nombre": "Producto 62",
+    "categoria": "Redes",
+    "precio": 189000,
+    "stock": 33,
+    "proveedor": {
+        "nombre": "TP-Link",
+        "pais": "China"
+    },
+    "caracteristicas": ["WiFi 6"],
+    "fecha_ingreso": "2024-09-02"
+},
+{
+    "producto_id": "P063",
+    "nombre": "Producto 63",
+    "categoria": "Almacenamiento",
+    "precio": 320000,
+    "stock": 21,
+    "proveedor": {
+        "nombre": "Seagate",
+        "pais": "USA"
+    },
+    "caracteristicas": ["Alta velocidad"],
+    "fecha_ingreso": "2024-07-29"
+},
+{
+    "producto_id": "P064",
+    "nombre": "Producto 64",
+    "categoria": "Computadores",
+    "precio": 2890000,
+    "stock": 4,
+    "proveedor": {
+        "nombre": "HP",
+        "pais": "USA"
+    },
+    "caracteristicas": ["SSD", "IPS"],
+    "fecha_ingreso": "2024-03-05"
+},
+{
+    "producto_id": "P065",
+    "nombre": "Producto 65",
+    "categoria": "Accesorios",
+    "precio": 172000,
+    "stock": 23,
+    "proveedor": {
+        "nombre": "Tech Import",
+        "pais": "Colombia"
+    },
+    "caracteristicas": ["Ergonómico"],
+    "fecha_ingreso": "2024-05-23"
+},
+{
+    "producto_id": "P066",
+    "nombre": "Producto 66",
+    "categoria": "Audio",
+    "precio": 650000,
+    "stock": 11,
+    "proveedor": {
+        "nombre": "Sony",
+        "pais": "Japón"
+    },
+    "caracteristicas": ["Cancelación de ruido", "Bluetooth"],
+    "fecha_ingreso": "2024-02-12"
+},
+{
+    "producto_id": "P067",
+    "nombre": "Producto 67",
+    "categoria": "Componentes",
+    "precio": 210000,
+    "stock": 29,
+    "proveedor": {
+        "nombre": "Corsair",
+        "pais": "USA"
+    },
+    "caracteristicas": ["Alta velocidad"],
+    "fecha_ingreso": "2024-06-30"
+},
+{
+    "producto_id": "P068",
+    "nombre": "Producto 68",
+    "categoria": "Monitores",
+    "precio": 1780000,
+    "stock": 6,
+    "proveedor": {
+        "nombre": "Acer",
+        "pais": "Taiwán"
+    },
+    "caracteristicas": ["IPS"],
+    "fecha_ingreso": "2024-10-20"
+},
+{
+    "producto_id": "P069",
+    "nombre": "Producto 69",
+    "categoria": "Redes",
+    "precio": 239000,
+    "stock": 27,
+    "proveedor": {
+        "nombre": "TP-Link",
+        "pais": "China"
+    },
+    "caracteristicas": ["WiFi 6", "Alta velocidad"],
+    "fecha_ingreso": "2024-07-07"
+},
+{
+    "producto_id": "P070",
+    "nombre": "Producto 70",
+    "categoria": "Almacenamiento",
+    "precio": 410000,
+    "stock": 16,
+    "proveedor": {
+        "nombre": "Kingston",
+        "pais": "Taiwán"
+    },
+    "caracteristicas": ["SSD"],
+    "fecha_ingreso": "2024-11-29"
+},
+{
+    "producto_id": "P071",
+    "nombre": "Producto 71",
+    "categoria": "Computadores",
+    "precio": 3300000,
+    "stock": 5,
+    "proveedor": {
+        "nombre": "Samsung",
+        "pais": "Corea"
+    },
+    "caracteristicas": ["IPS"],
+    "fecha_ingreso": "2024-04-09"
+},
+{
+    "producto_id": "P072",
+    "nombre": "Producto 72",
+    "categoria": "Accesorios",
+    "precio": 98000,
+    "stock": 31,
+    "proveedor": {
+        "nombre": "Tech Import",
+        "pais": "Colombia"
+    },
+    "caracteristicas": ["RGB"],
+    "fecha_ingreso": "2024-02-28"
+},
+{
+    "producto_id": "P073",
+    "nombre": "Producto 73",
+    "categoria": "Audio",
+    "precio": 470000,
+    "stock": 20,
+    "proveedor": {
+        "nombre": "Sony",
+        "pais": "Japón"
+    },
+    "caracteristicas": ["Bluetooth"],
+    "fecha_ingreso": "2024-08-01"
+},
+{
+    "producto_id": "P074",
+    "nombre": "Producto 74",
+    "categoria": "Componentes",
+    "precio": 315000,
+    "stock": 13,
+    "proveedor": {
+        "nombre": "Corsair",
+        "pais": "USA"
+    },
+    "caracteristicas": ["RGB"],
+    "fecha_ingreso": "2024-10-13"
+},
+{
+    "producto_id": "P075",
+    "nombre": "Producto 75",
+    "categoria": "Monitores",
+    "precio": 1490000,
+    "stock": 7,
+    "proveedor": {
+        "nombre": "Acer",
+        "pais": "Taiwán"
+    },
+    "caracteristicas": ["IPS"],
+    "fecha_ingreso": "2024-01-18"
+},
+{
+    "producto_id": "P076",
+    "nombre": "Producto 76",
+    "categoria": "Redes",
+    "precio": 278000,
+    "stock": 24,
+    "proveedor": {
+        "nombre": "TP-Link",
+        "pais": "China"
+    },
+    "caracteristicas": ["WiFi 6"],
+    "fecha_ingreso": "2024-03-11"
+},
+{
+    "producto_id": "P077",
+    "nombre": "Producto 77",
+    "categoria": "Almacenamiento",
+    "precio": 380000,
+    "stock": 19,
+    "proveedor": {
+        "nombre": "Seagate",
+        "pais": "USA"
+    },
+    "caracteristicas": ["Alta velocidad"],
+    "fecha_ingreso": "2024-06-12"
+},
+{
+    "producto_id": "P078",
+    "nombre": "Producto 78",
+    "categoria": "Computadores",
+    "precio": 3100000,
+    "stock": 6,
+    "proveedor": {
+        "nombre": "HP",
+        "pais": "USA"
+    },
+    "caracteristicas": ["SSD"],
+    "fecha_ingreso": "2024-12-17"
+},
+{
+    "producto_id": "P079",
+    "nombre": "Producto 79",
+    "categoria": "Accesorios",
+    "precio": 142000,
+    "stock": 26,
+    "proveedor": {
+        "nombre": "Tech Import",
+        "pais": "Colombia"
+    },
+    "caracteristicas": ["Ergonómico"],
+    "fecha_ingreso": "2024-09-14"
+},
+{
+    "producto_id": "P080",
+    "nombre": "Producto 80",
+    "categoria": "Audio",
+    "precio": 520000,
+    "stock": 14,
+    "proveedor": {
+        "nombre": "Sony",
+        "pais": "Japón"
+    },
+    "caracteristicas": ["Bluetooth"],
+    "fecha_ingreso": "2024-05-27"
+},
+{
+    "producto_id": "P081",
+    "nombre": "Producto 81",
+    "categoria": "Componentes",
+    "precio": 230000,
+    "stock": 22,
+    "proveedor": {
+        "nombre": "Corsair",
+        "pais": "USA"
+    },
+    "caracteristicas": ["Alta velocidad"],
+    "fecha_ingreso": "2024-03-03"
+},
+{
+    "producto_id": "P082",
+    "nombre": "Producto 82",
+    "categoria": "Monitores",
+    "precio": 1400000,
+    "stock": 5,
+    "proveedor": {
+        "nombre": "Acer",
+        "pais": "Taiwán"
+    },
+    "caracteristicas": ["IPS"],
+    "fecha_ingreso": "2024-07-20"
+},
+{
+    "producto_id": "P083",
+    "nombre": "Producto 83",
+    "categoria": "Redes",
+    "precio": 258000,
+    "stock": 28,
+    "proveedor": {
+        "nombre": "TP-Link",
+        "pais": "China"
+    },
+    "caracteristicas": ["WiFi 6"],
+    "fecha_ingreso": "2024-11-10"
+},
+{
+    "producto_id": "P084",
+    "nombre": "Producto 84",
+    "categoria": "Almacenamiento",
+    "precio": 305000,
+    "stock": 20,
+    "proveedor": {
+        "nombre": "Seagate",
+        "pais": "USA"
+    },
+    "caracteristicas": ["SSD"],
+    "fecha_ingreso": "2024-08-23"
+},
+{
+    "producto_id": "P085",
+    "nombre": "Producto 85",
+    "categoria": "Computadores",
+    "precio": 3350000,
+    "stock": 4,
+    "proveedor": {
+        "nombre": "Samsung",
+        "pais": "Corea"
+    },
+    "caracteristicas": ["IPS", "SSD"],
+    "fecha_ingreso": "2024-10-04"
+},
+{
+    "producto_id": "P086",
+    "nombre": "Producto 86",
+    "categoria": "Accesorios",
+    "precio": 157000,
+    "stock": 30,
+    "proveedor": {
+        "nombre": "Tech Import",
+        "pais": "Colombia"
+    },
+    "caracteristicas": ["RGB"],
+    "fecha_ingreso": "2024-04-16"
+},
+{
+    "producto_id": "P087",
+    "nombre": "Producto 87",
+    "categoria": "Audio",
+    "precio": 490000,
+    "stock": 19,
+    "proveedor": {
+        "nombre": "Sony",
+        "pais": "Japón"
+    },
+    "caracteristicas": ["Cancelación de ruido"],
+    "fecha_ingreso": "2024-12-22"
+},
+{
+    "producto_id": "P088",
+    "nombre": "Producto 88",
+    "categoria": "Componentes",
+    "precio": 260000,
+    "stock": 27,
+    "proveedor": {
+        "nombre": "Corsair",
+        "pais": "USA"
+    },
+    "caracteristicas": ["Alta velocidad"],
+    "fecha_ingreso": "2024-06-09"
+},
+{
+    "producto_id": "P089",
+    "nombre": "Producto 89",
+    "categoria": "Monitores",
+    "precio": 1700000,
+    "stock": 7,
+    "proveedor": {
+        "nombre": "Acer",
+        "pais": "Taiwán"
+    },
+    "caracteristicas": ["IPS"],
+    "fecha_ingreso": "2024-09-30"
+},
+{
+    "producto_id": "P090",
+    "nombre": "Producto 90",
+    "categoria": "Redes",
+    "precio": 298000,
+    "stock": 26,
+    "proveedor": {
+        "nombre": "TP-Link",
+        "pais": "China"
+    },
+    "caracteristicas": ["WiFi 6"],
+    "fecha_ingreso": "2024-10-14"
+},
+{
+    "producto_id": "P091",
+    "nombre": "Producto 91",
+    "categoria": "Almacenamiento",
+    "precio": 345000,
+    "stock": 15,
+    "proveedor": {
+        "nombre": "Seagate",
+        "pais": "USA"
+    },
+    "caracteristicas": ["SSD"],
+    "fecha_ingreso": "2024-07-01"
+},
+{
+    "producto_id": "P092",
+    "nombre": "Producto 92",
+    "categoria": "Computadores",
+    "precio": 3150000,
+    "stock": 6,
+    "proveedor": {
+        "nombre": "HP",
+        "pais": "USA"
+    },
+    "caracteristicas": ["IPS"],
+    "fecha_ingreso": "2024-06-26"
+},
+{
+    "producto_id": "P093",
+    "nombre": "Producto 93",
+    "categoria": "Accesorios",
+    "precio": 135000,
+    "stock": 32,
+    "proveedor": {
+        "nombre": "Tech Import",
+        "pais": "Colombia"
+    },
+    "caracteristicas": ["Ergonómico"],
+    "fecha_ingreso": "2024-11-07"
+},
+{
+    "producto_id": "P094",
+    "nombre": "Producto 94",
+    "categoria": "Audio",
+    "precio": 560000,
+    "stock": 13,
+    "proveedor": {
+        "nombre": "Sony",
+        "pais": "Japón"
+    },
+    "caracteristicas": ["Bluetooth"],
+    "fecha_ingreso": "2024-08-04"
+},
+{
+    "producto_id": "P095",
+    "nombre": "Producto 95",
+    "categoria": "Componentes",
+    "precio": 245000,
+    "stock": 24,
+    "proveedor": {
+        "nombre": "Corsair",
+        "pais": "USA"
+    },
+    "caracteristicas": ["RGB"],
+    "fecha_ingreso": "2024-04-20"
+},
+{
+    "producto_id": "P096",
+    "nombre": "Producto 96",
+    "categoria": "Monitores",
+    "precio": 1650000,
+    "stock": 8,
+    "proveedor": {
+        "nombre": "Acer",
+        "pais": "Taiwán"
+    },
+    "caracteristicas": ["IPS"],
+    "fecha_ingreso": "2024-09-18"
+},
+{
+    "producto_id": "P097",
+    "nombre": "Producto 97",
+    "categoria": "Redes",
+    "precio": 255000,
+    "stock": 29,
+    "proveedor": {
+        "nombre": "TP-Link",
+        "pais": "China"
+    },
+    "caracteristicas": ["WiFi 6", "Alta velocidad"],
+    "fecha_ingreso": "2024-03-27"
+},
+{
+    "producto_id": "P098",
+    "nombre": "Producto 98",
+    "categoria": "Almacenamiento",
+    "precio": 360000,
+    "stock": 18,
+    "proveedor": {
+        "nombre": "Seagate",
+        "pais": "USA"
+    },
+    "caracteristicas": ["SSD"],
+    "fecha_ingreso": "2024-02-14"
+},
+{
+    "producto_id": "P099",
+    "nombre": "Producto 99",
+    "categoria": "Computadores",
+    "precio": 2990000,
+    "stock": 7,
+    "proveedor": {
+        "nombre": "Samsung",
+        "pais": "Corea"
+    },
+    "caracteristicas": ["IPS"],
+    "fecha_ingreso": "2024-12-28"
+},
+{
+    "producto_id": "P100",
+    "nombre": "Producto 100",
+    "categoria": "Accesorios",
+    "precio": 159000,
+    "stock": 35,
+    "proveedor": {
+        "nombre": "Tech Import",
+        "pais": "Colombia"
+    },
+    "caracteristicas": ["RGB", "Alta velocidad"],
+    "fecha_ingreso": "2024-10-30"
+}
+]
